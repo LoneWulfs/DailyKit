@@ -15,7 +15,8 @@ sentence, there should be a DailyKit tool that fixes it in one command.
 
 | Tool | What it does | Status |
 |------|--------------|--------|
-| [`tidy`](./tidy) | Organize a messy folder (Downloads, Desktop…) by file type. Dry-run by default, with one-command undo. | ✅ v0.1 |
+| [`tidy`](./tidy) | Organize a messy folder (Downloads, Desktop…) by type or date. Dry-run by default, with one-command undo. | ✅ v0.2 |
+| [`subscan`](./subscan) | Find recurring charges and forgotten subscriptions in your bank/card CSV — totally offline. | ✅ v0.1 |
 
 *More on the way. Suggestions and contributions welcome — see below.*
 
