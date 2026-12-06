@@ -21,8 +21,9 @@ classifiers = [
 dependencies = []
 
 [project.urls]
-Homepage = "https://github.com/"
-Source = "https://github.com/"
+Homepage = "https://github.com/LoneWulfs/DailyKit"
+Source = "https://github.com/LoneWulfs/DailyKit/tree/main/tidy"
+Issues = "https://github.com/LoneWulfs/DailyKit/issues"
 
 [project.scripts]
 tidy = "tidy.cli:main"
