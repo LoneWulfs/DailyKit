@@ -1,0 +1,123 @@
+# tidy
+
+> Organize a messy folder by file type — **dry-run by default**, with **one-command undo**.
+
+Your Downloads folder is a landfill. `tidy` sorts it into clean category folders
+(`Images/`, `Documents/`, `Videos/`…) in one command. Unlike most organizers,
+it never surprises you:
+
+- **It shows you first.** `tidy preview` prints exactly what would move. Nothing
+  is touched until you say so.
+- **It's reversible.** Changed your mind? `tidy undo` puts every file back
+  exactly where it was and cleans up the folders it created.
+- **It's careful.** It never overwrites a file (name clashes get a ` (1)`
+  suffix), never touches your subfolders, and never deletes anything.
+
+No dependencies. No network. No config required. Pure Python standard library.
+
+## Install
+
+Requires Python 3.9+.
+
+```bash
+# From this folder
+pip install .
+```
+
+That gives you a `tidy` command. Or run it without installing:
+
+```bash
+python -m tidy <command>
+```
+
+## Usage
+
+```bash
+# 1. See what would happen (safe, moves nothing)
+tidy preview ~/Downloads
+
+# 2. Do it (asks for confirmation)
+tidy run ~/Downloads
+
+# ...or skip the prompt
+tidy run -y ~/Downloads
+
+# 3. Undo the last run, completely
+tidy undo
+```
+
+### Example
+
+```
+$ tidy preview ~/Downloads
+Preview - nothing will be moved:
+
+  Documents/  (3)
+    invoice.pdf
+    lease.docx
+    notes.txt
+
+  Images/  (2)
+    screenshot.png
+    vacation.jpg
+
+  Installers/  (1)
+    setup.exe
+
+  6 file(s) across 3 folder(s).
+```
+
+## How it decides
+
+Files are sorted by extension into these categories by default:
+
+| Category | Examples |
+|----------|----------|
+| Images | jpg, png, gif, svg, webp, heic… |
+| Documents | pdf, docx, txt, md, xlsx, csv… |
+| Videos | mp4, mov, mkv, webm… |
+| Audio | mp3, wav, flac, m4a… |
+| Archives | zip, rar, 7z, tar.gz… |
+| Code | py, js, ts, html, json, sh… |
+| Installers | exe, msi, dmg, deb, apk… |
+| Other | everything else |
+
+**What it never touches:** subfolders, hidden files (names starting with `.`),
+and its own internal files.
+
+## Configuration (optional)
+
+Drop a JSON file to change the categories or behaviour:
+
+- **Windows:** `%APPDATA%\tidy\config.json`
+- **macOS / Linux:** `~/.config/tidy/config.json`
+
+```json
+{
+  "categories": {
+    "Pictures": ["jpg", "jpeg", "png"],
+    "PDFs": ["pdf"]
+  },
+  "other_category": "Misc",
+  "skip_hidden": true
+}
+```
+
+Set `"other_category": null` to leave unrecognized files where they are.
+
+## How undo works
+
+Each `tidy run` records the exact moves it made to a small journal (next to your
+config). `tidy undo` reverses the most recent run — it's a stack, so you can undo
+run after run. The journal is the only state `tidy` keeps.
+
+## Development
+
+```bash
+pip install -e ".[dev]"
+pytest
+```
+
+## License
+
+[MIT](../LICENSE)
