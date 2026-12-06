@@ -18,9 +18,21 @@ nothing is uploaded, stored, or sent anywhere. No account, no API, no tracking.
 
 Requires Python 3.9+. Zero dependencies.
 
+Install straight from GitHub — this gives you a global `subscan` command:
+
 ```bash
-pip install .           # from this folder, gives you a `subscan` command
-# or run without installing:
+pip install "git+https://github.com/LoneWulfs/DailyKit.git#subdirectory=subscan"
+```
+
+Or from a local clone:
+
+```bash
+pip install ./subscan       # from the repo root
+```
+
+Or run it without installing:
+
+```bash
 python -m subscan scan statements.csv
 ```
 

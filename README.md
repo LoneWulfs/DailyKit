@@ -20,6 +20,19 @@ sentence, there should be a DailyKit tool that fixes it in one command.
 
 *More on the way. Suggestions and contributions welcome — see below.*
 
+## Install
+
+Each tool installs on its own with `pip` and gives you a global command. No
+dependencies, Python 3.9+. Install straight from GitHub:
+
+```bash
+pip install "git+https://github.com/LoneWulfs/DailyKit.git#subdirectory=tidy"
+pip install "git+https://github.com/LoneWulfs/DailyKit.git#subdirectory=subscan"
+```
+
+Then run `tidy` or `subscan` from anywhere. (Prefer not to install? Each tool
+also runs with `python -m tidy` / `python -m subscan` from a clone.)
+
 ## Principles
 
 Every DailyKit tool follows the same rules:

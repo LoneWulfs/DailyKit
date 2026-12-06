@@ -21,14 +21,21 @@ No dependencies. No network. No config required. Pure Python standard library.
 
 ## Install
 
-Requires Python 3.9+.
+Requires Python 3.9+. Zero dependencies.
+
+Install straight from GitHub — this gives you a global `tidy` command:
 
 ```bash
-# From this folder
-pip install .
+pip install "git+https://github.com/LoneWulfs/DailyKit.git#subdirectory=tidy"
 ```
 
-That gives you a `tidy` command. Or run it without installing:
+Or from a local clone:
+
+```bash
+pip install ./tidy          # from the repo root
+```
+
+Or run it without installing at all:
 
 ```bash
 python -m tidy <command>
