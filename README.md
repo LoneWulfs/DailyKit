@@ -2,8 +2,8 @@
 
 > Small, safe tools that make everyday computer chores easier.
 
-DailyKit is a family of focused command-line tools. Each one does **one ordinary
-task really well** — no bloat, no accounts, no telemetry, no network access
+DailyKit is a family of focused tools — mostly command-line, plus the odd web
+app. Each one does **one ordinary task really well** — no bloat, no accounts, no telemetry, no network access
 unless the tool explicitly needs it. **Every tool lives in its own repository**
 so it can be installed, versioned, and starred on its own.
 
@@ -32,6 +32,13 @@ Find recurring charges and forgotten subscriptions in your bank/card CSV —
 ```bash
 pip install "git+https://github.com/LoneWulfs/subscan.git"
 ```
+
+### 🏍 [RideFix](https://github.com/LoneWulfs/ridefix)
+An **offline roadside troubleshooter** for common India bikes. Pick your bike and
+a symptom → ranked likely causes, DIY checks, and when to see a mechanic. A web
+app you **install to your phone** and use with no signal.
+
+**▶ Open it:** https://lonewulfs.github.io/ridefix/ — then *Add to Home Screen*.
 
 *More on the way.*
 
