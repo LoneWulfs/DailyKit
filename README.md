@@ -2,6 +2,10 @@
 
 > Small, safe tools that make everyday computer chores easier.
 
+<p align="center">
+  <img src="tidy/assets/demo.svg" width="760" alt="tidy — a safe, undoable folder organizer, shown previewing a Downloads folder">
+</p>
+
 DailyKit is a growing collection of focused utilities. Each one does **one
 ordinary task really well** — no bloat, no accounts, no telemetry, no network
 access unless a tool explicitly needs it. If you can describe the annoyance in a
@@ -26,14 +30,30 @@ Every DailyKit tool follows the same rules:
    no dependencies you didn't ask for.
 4. **One job, done well.** Small scope, sharp execution.
 
-## Quick start
+## tidy — the first tool
 
-Each tool lives in its own folder with its own README. For the first one:
+**What it does:** your Downloads (or Desktop, or any folder) turns into a
+landfill of mixed files. `tidy` sorts them into clean category folders —
+`Images/`, `Documents/`, `Videos/`, `Audio/`, `Archives/`, `Code/`,
+`Installers/` — in one command.
+
+**Why it's different:** it never surprises you.
+
+- **Shows you first** — `tidy preview` prints exactly what would move. Nothing is touched.
+- **Fully reversible** — `tidy undo` puts every file back and removes the folders it made.
+- **Careful** — never overwrites (name clashes get a ` (1)` suffix), never touches your subfolders, never deletes.
+
+**How to use:**
 
 ```bash
 cd tidy
-python -m tidy preview ~/Downloads
+
+python -m tidy preview ~/Downloads   # 1. see what would happen (safe)
+python -m tidy run ~/Downloads       # 2. do it (asks to confirm)
+python -m tidy undo                  # 3. changed your mind? undo it all
 ```
+
+Full docs: **[tidy/README.md](./tidy/README.md)**.
 
 ## Contributing
 

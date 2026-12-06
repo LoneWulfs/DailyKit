@@ -2,6 +2,10 @@
 
 > Organize a messy folder by file type — **dry-run by default**, with **one-command undo**.
 
+<p align="center">
+  <img src="assets/demo.svg" width="760" alt="tidy previewing a Downloads folder before organizing it">
+</p>
+
 Your Downloads folder is a landfill. `tidy` sorts it into clean category folders
 (`Images/`, `Documents/`, `Videos/`…) in one command. Unlike most organizers,
 it never surprises you:
