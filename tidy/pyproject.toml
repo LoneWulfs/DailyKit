@@ -4,8 +4,8 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "dailykit-tidy"
-version = "0.1.0"
-description = "Safely organize a messy folder by file type — dry-run by default, with one-command undo."
+version = "0.2.0"
+description = "Safely organize a messy folder by file type or date — dry-run by default, with one-command undo."
 readme = "README.md"
 requires-python = ">=3.9"
 license = { text = "MIT" }

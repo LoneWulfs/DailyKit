@@ -50,6 +50,23 @@ tidy run -y ~/Downloads
 tidy undo
 ```
 
+### More ways to organize
+
+```bash
+# Group by date modified instead of file type -> 2026/December/, 2025/July/ ...
+tidy run --by date ~/Downloads
+
+# Also pull files out of nested subfolders (not just the top level)
+tidy run -r ~/Downloads
+
+# Combine them
+tidy preview --by date -r ~/Downloads
+```
+
+`--by date` sorts into `YYYY/Month` folders using each file's modified time.
+`-r` / `--recursive` reaches into subfolders too — always `preview` it first,
+and remember `tidy undo` reverses the whole thing if it's not what you wanted.
+
 ### Example
 
 ```
@@ -91,7 +108,13 @@ and its own internal files.
 
 ## Configuration (optional)
 
-Drop a JSON file to change the categories or behaviour:
+Generate a starter config you can edit:
+
+```bash
+tidy init          # writes to the standard location for your OS
+```
+
+Or drop a JSON file there yourself to change the categories or behaviour:
 
 - **Windows:** `%APPDATA%\tidy\config.json`
 - **macOS / Linux:** `~/.config/tidy/config.json`

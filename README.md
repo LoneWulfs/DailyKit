@@ -53,6 +53,9 @@ python -m tidy run ~/Downloads       # 2. do it (asks to confirm)
 python -m tidy undo                  # 3. changed your mind? undo it all
 ```
 
+Also: `--by date` (sort into `2026/December/` folders), `-r` (reach into
+subfolders), and `tidy init` (make a custom config).
+
 Full docs: **[tidy/README.md](./tidy/README.md)**.
 
 ## Contributing

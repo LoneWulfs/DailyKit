@@ -57,6 +57,20 @@ def _config_path() -> Path:
     return base / "tidy" / "config.json"
 
 
+def config_path() -> Path:
+    """Public accessor for the default config file location."""
+    return _config_path()
+
+
+def default_config_dict() -> dict:
+    """The default configuration as a plain dict, ready to serialize."""
+    return {
+        "categories": DEFAULT_CATEGORIES,
+        "other_category": DEFAULT_OTHER_CATEGORY,
+        "skip_hidden": True,
+    }
+
+
 class Config:
     """Resolved configuration used by the organizer."""
 
